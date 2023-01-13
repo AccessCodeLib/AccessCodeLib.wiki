@@ -1,4 +1,3 @@
-# Access Code Library
 _Reusabe code for Access applications_
 
 ## Import and export code with [ACLib Import Wizard](https://wiki.access-codelib.net/ACLib-Import-Wizard) ([GitHub](https://github.com/AccessCodeLib/ACLibImportWizard))
