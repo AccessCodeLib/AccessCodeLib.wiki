@@ -1,4 +1,3 @@
-## CodeLib tags
 ```vba
 <codelib>
   <file>_codelib/addins/ImportWizard/ACLibFileManager.cls</file>
