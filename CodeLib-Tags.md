@@ -9,7 +9,6 @@
 </codelib>
 ```
 
-### Description
 | Tag | Description |
 | --- | ----------- |
 | `<file>` | relative path to file in repository |
